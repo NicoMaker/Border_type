@@ -1,0 +1,351 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #0a0a0f;
+  --surface: #13131a;
+  --card: #1a1a24;
+  --accent: #e8ff47;
+  --accent2: #ff4fd8;
+  --accent3: #4fffb0;
+  --text: #f0f0f0;
+  --muted: #888;
+  --border-color: #e8ff47;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "JetBrains Mono", monospace;
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+header h1 {
+  font-family: "Syne", sans-serif;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  color: var(--accent);
+  letter-spacing: -2px;
+  line-height: 1;
+}
+
+header p {
+  color: var(--muted);
+  margin-top: 10px;
+  font-size: 0.85rem;
+}
+
+.section-title {
+  font-family: "Syne", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--accent2);
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 24px;
+  padding-left: 12px;
+  border-left: 3px solid var(--accent2);
+}
+
+.section {
+  margin-bottom: 60px;
+}
+
+/* ── GRID ── */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+/* ── CARD ── */
+.card {
+  background: var(--card);
+  border-radius: 8px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-3px);
+}
+
+.card-label {
+  font-size: 0.72rem;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.card-tag {
+  background: #0a0a0f;
+  color: var(--accent);
+  font-size: 0.8rem;
+  padding: 4px 10px;
+  border-radius: 4px;
+  display: inline-block;
+}
+
+.card-desc {
+  font-size: 0.78rem;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* ── DEMO BOXES ── */
+.demo-box {
+  width: 100%;
+  height: 70px;
+  border-radius: 6px;
+  background: #0d0d14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+/* Border STYLES */
+.b-solid {
+  border: 4px solid var(--border-color);
+}
+.b-dashed {
+  border: 4px dashed var(--accent2);
+}
+.b-dotted {
+  border: 4px dotted var(--accent3);
+}
+.b-double {
+  border: 6px double #fff;
+}
+.b-groove {
+  border: 6px groove #aaa;
+}
+.b-ridge {
+  border: 6px ridge #aaa;
+}
+.b-inset {
+  border: 6px inset #aaa;
+}
+.b-outset {
+  border: 6px outset #aaa;
+}
+.b-none {
+  border: 4px none var(--border-color);
+  background: #1a1a24;
+}
+.b-hidden {
+  border: 4px hidden var(--border-color);
+}
+
+/* Border RADIUS */
+.br-0 {
+  border: 3px solid var(--border-color);
+  border-radius: 0;
+}
+.br-4 {
+  border: 3px solid var(--border-color);
+  border-radius: 4px;
+}
+.br-8 {
+  border: 3px solid var(--border-color);
+  border-radius: 8px;
+}
+.br-16 {
+  border: 3px solid var(--border-color);
+  border-radius: 16px;
+}
+.br-50p {
+  border: 3px solid var(--border-color);
+  border-radius: 50%;
+  height: 70px;
+  width: 70px;
+  margin: auto;
+}
+.br-pill {
+  border: 3px solid var(--border-color);
+  border-radius: 9999px;
+}
+.br-tl {
+  border: 3px solid var(--border-color);
+  border-top-left-radius: 20px;
+}
+.br-tr {
+  border: 3px solid var(--border-color);
+  border-top-right-radius: 20px;
+}
+.br-bl {
+  border: 3px solid var(--border-color);
+  border-bottom-left-radius: 20px;
+}
+.br-br {
+  border: 3px solid var(--border-color);
+  border-bottom-right-radius: 20px;
+}
+.br-diag {
+  border: 3px solid var(--border-color);
+  border-radius: 30px 0 30px 0;
+}
+.br-mix {
+  border: 3px solid var(--border-color);
+  border-radius: 50% 20% 30% 60%;
+}
+
+/* Border SIDES */
+.bs-top {
+  border-top: 4px solid var(--accent);
+}
+.bs-right {
+  border-right: 4px solid var(--accent2);
+}
+.bs-bottom {
+  border-bottom: 4px solid var(--accent3);
+}
+.bs-left {
+  border-left: 4px solid #ff9f47;
+}
+.bs-tb {
+  border-top: 4px solid var(--accent);
+  border-bottom: 4px solid var(--accent);
+}
+.bs-lr {
+  border-left: 4px solid var(--accent2);
+  border-right: 4px solid var(--accent2);
+}
+
+/* Border COLORS */
+.bc-single {
+  border: 4px solid #e8ff47;
+}
+.bc-gradient {
+  border: 4px solid transparent;
+  background:
+    linear-gradient(#0d0d14, #0d0d14) padding-box,
+    linear-gradient(135deg, #e8ff47, #ff4fd8) border-box;
+}
+.bc-multi {
+  border-top: 4px solid #e8ff47;
+  border-right: 4px solid #ff4fd8;
+  border-bottom: 4px solid #4fffb0;
+  border-left: 4px solid #ff9f47;
+}
+.bc-transparent {
+  border: 4px solid transparent;
+  outline: 2px solid var(--muted);
+}
+
+/* Outline */
+.out-solid {
+  outline: 3px solid var(--accent);
+  outline-offset: 4px;
+}
+.out-dashed {
+  outline: 3px dashed var(--accent2);
+  outline-offset: 6px;
+}
+.out-double {
+  outline: 4px double #fff;
+  outline-offset: 4px;
+}
+.out-inset {
+  outline: 3px inset var(--accent3);
+  outline-offset: 2px;
+}
+
+/* Box-shadow borders */
+.sh-single {
+  box-shadow: 0 0 0 3px var(--accent);
+}
+.sh-double {
+  box-shadow:
+    0 0 0 3px var(--accent),
+    0 0 0 6px var(--accent2);
+}
+.sh-triple {
+  box-shadow:
+    0 0 0 2px var(--accent),
+    0 0 0 4px var(--accent2),
+    0 0 0 6px var(--accent3);
+}
+.sh-glow {
+  box-shadow:
+    0 0 0 2px var(--accent),
+    0 0 20px var(--accent);
+}
+.sh-inset {
+  box-shadow: inset 0 0 0 3px var(--accent2);
+}
+
+/* Pseudo-element border */
+.pseudo-box {
+  position: relative;
+}
+.pseudo-box::before {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 8px;
+  background: linear-gradient(
+    135deg,
+    var(--accent),
+    var(--accent2),
+    var(--accent3)
+  );
+  z-index: 0;
+}
+.pseudo-box::after {
+  content: "pseudo ::before";
+  position: absolute;
+  inset: 0;
+  border-radius: 6px;
+  background: #0d0d14;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+/* ── CODICE ── */
+.code {
+  background: #0a0a0f;
+  border: 1px solid #2a2a3a;
+  border-radius: 4px;
+  padding: 8px 12px;
+  font-size: 0.72rem;
+  color: var(--accent3);
+  word-break: break-all;
+}
+
+/* ── DIVISORE ── */
+.divider {
+  border: none;
+  border-top: 1px solid #1e1e2e;
+  margin: 40px 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg);
+}
+::-webkit-scrollbar-thumb {
+  background: #333;
+  border-radius: 3px;
+}

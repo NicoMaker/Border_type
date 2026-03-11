@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tutti i tipi di Border CSS</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>CSS BORDER TYPES</h1>
+      <p>Tutti i tipi di bordo di un elemento HTML — guida visiva completa</p>
+    </header>
+
+    <!-- 1. BORDER-STYLE -->
+    <section class="section">
+      <div class="section-title">1. border-style</div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-label">Stile</div>
+          <div class="demo-box b-solid"></div>
+          <div class="card-tag">solid</div>
+          <div class="code">border: 4px solid yellow;</div>
+          <div class="card-desc">Linea continua piena. Il più usato.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Stile</div>
+          <div class="demo-box b-dashed"></div>
+          <div class="card-tag">dashed</div>
+          <div class="code">border: 4px dashed pink;</div>
+          <div class="card-desc">
+            Linea tratteggiata con tratti rettangolari.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Stile</div>
+          <div class="demo-box b-dotted"></div>
+          <div class="card-tag">dotted</div>
+          <div class="code">border: 4px dotted green;</div>
+          <div class="card-desc">Bordo a puntini.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Stile</div>
+          <div class="demo-box b-double"></div>
+          <div class="card-tag">double</div>
+          <div class="code">border: 6px double white;</div>
+          <div class="card-desc">
+            Doppia linea separata da spazio. Minimo 3px.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Stile</div>
+          <div class="demo-box b-groove"></div>
+          <div class="card-tag">groove</div>
+          <div class="code">border: 6px groove gray;</div>
+          <div class="card-desc">Effetto inciso/scavato 3D.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Stile</div>
+          <div class="demo-box b-ridge"></div>
+          <div class="card-tag">ridge</div>
+          <div class="code">border: 6px ridge gray;</div>
+          <div class="card-desc">
+            Effetto in rilievo 3D (opposto di groove).
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Stile</div>
+          <div class="demo-box b-inset"></div>
+          <div class="card-tag">inset</div>
+          <div class="code">border: 6px inset gray;</div>
+          <div class="card-desc">Effetto affossato verso l'interno.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Stile</div>
+          <div class="demo-box b-outset"></div>
+          <div class="card-tag">outset</div>
+          <div class="code">border: 6px outset gray;</div>
+          <div class="card-desc">Effetto sporgente verso l'esterno.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Stile</div>
+          <div class="demo-box b-none"><span>nessun bordo</span></div>
+          <div class="card-tag">none</div>
+          <div class="code">border: none;</div>
+          <div class="card-desc">Rimuove il bordo completamente.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Stile</div>
+          <div class="demo-box b-hidden"><span>nascosto</span></div>
+          <div class="card-tag">hidden</div>
+          <div class="code">border: hidden;</div>
+          <div class="card-desc">Come none, ma prioritario nelle tabelle.</div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- 2. BORDER SIDES -->
+    <section class="section">
+      <div class="section-title">2. Lati del bordo</div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-label">Lato</div>
+          <div class="demo-box bs-top"></div>
+          <div class="card-tag">border-top</div>
+          <div class="code">border-top: 4px solid yellow;</div>
+          <div class="card-desc">Solo il bordo superiore.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Lato</div>
+          <div class="demo-box bs-right"></div>
+          <div class="card-tag">border-right</div>
+          <div class="code">border-right: 4px solid pink;</div>
+          <div class="card-desc">Solo il bordo destro.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Lato</div>
+          <div class="demo-box bs-bottom"></div>
+          <div class="card-tag">border-bottom</div>
+          <div class="code">border-bottom: 4px solid green;</div>
+          <div class="card-desc">Solo il bordo inferiore.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Lato</div>
+          <div class="demo-box bs-left"></div>
+          <div class="card-tag">border-left</div>
+          <div class="code">border-left: 4px solid orange;</div>
+          <div class="card-desc">Solo il bordo sinistro.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Combinazioni</div>
+          <div class="demo-box bs-tb"></div>
+          <div class="card-tag">top + bottom</div>
+          <div class="code">
+            border-top: 4px solid yellow;<br />border-bottom: 4px solid yellow;
+          </div>
+          <div class="card-desc">Solo i bordi orizzontali.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Combinazioni</div>
+          <div class="demo-box bs-lr"></div>
+          <div class="card-tag">left + right</div>
+          <div class="code">
+            border-left: 4px solid pink;<br />border-right: 4px solid pink;
+          </div>
+          <div class="card-desc">Solo i bordi verticali.</div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- 3. BORDER-RADIUS -->
+    <section class="section">
+      <div class="section-title">3. border-radius</div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-label">Radius</div>
+          <div class="demo-box br-0"></div>
+          <div class="card-tag">0px — spigoli vivi</div>
+          <div class="code">border-radius: 0;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Radius</div>
+          <div class="demo-box br-4"></div>
+          <div class="card-tag">4px — leggero</div>
+          <div class="code">border-radius: 4px;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Radius</div>
+          <div class="demo-box br-8"></div>
+          <div class="card-tag">8px — standard</div>
+          <div class="code">border-radius: 8px;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Radius</div>
+          <div class="demo-box br-16"></div>
+          <div class="card-tag">16px — arrotondato</div>
+          <div class="code">border-radius: 16px;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Radius</div>
+          <div
+            class="demo-box"
+            style="align-items: center; justify-content: center"
+          >
+            <div
+              style="
+                width: 70px;
+                height: 70px;
+                border: 3px solid var(--border-color);
+                border-radius: 50%;
+              "
+            ></div>
+          </div>
+          <div class="card-tag">50% — cerchio</div>
+          <div class="code">border-radius: 50%;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Radius</div>
+          <div class="demo-box br-pill"></div>
+          <div class="card-tag">9999px — pill</div>
+          <div class="code">border-radius: 9999px;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Radius singolo</div>
+          <div class="demo-box br-tl"></div>
+          <div class="card-tag">top-left only</div>
+          <div class="code">border-top-left-radius: 20px;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Radius singolo</div>
+          <div class="demo-box br-tr"></div>
+          <div class="card-tag">top-right only</div>
+          <div class="code">border-top-right-radius: 20px;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Radius singolo</div>
+          <div class="demo-box br-bl"></div>
+          <div class="card-tag">bottom-left only</div>
+          <div class="code">border-bottom-left-radius: 20px;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Radius singolo</div>
+          <div class="demo-box br-br"></div>
+          <div class="card-tag">bottom-right only</div>
+          <div class="code">border-bottom-right-radius: 20px;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Radius creativo</div>
+          <div class="demo-box br-diag"></div>
+          <div class="card-tag">diagonale</div>
+          <div class="code">border-radius: 30px 0 30px 0;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Radius creativo</div>
+          <div class="demo-box br-mix"></div>
+          <div class="card-tag">organico</div>
+          <div class="code">border-radius: 50% 20% 30% 60%;</div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- 4. BORDER COLOR -->
+    <section class="section">
+      <div class="section-title">4. Colori del bordo</div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-label">Colore</div>
+          <div class="demo-box bc-single"></div>
+          <div class="card-tag">colore singolo</div>
+          <div class="code">border: 4px solid #e8ff47;</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Colore</div>
+          <div class="demo-box bc-gradient"></div>
+          <div class="card-tag">gradiente</div>
+          <div class="code">
+            background: linear-gradient(bg,bg) padding-box,<br />linear-gradient(135deg,…)
+            border-box;
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Colore</div>
+          <div class="demo-box bc-multi"></div>
+          <div class="card-tag">4 colori diversi</div>
+          <div class="code">
+            border-top: solid yellow;<br />border-right: solid pink;<br />border-bottom:
+            solid green;<br />border-left: solid orange;
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Colore</div>
+          <div class="demo-box bc-transparent"><span>trasparente</span></div>
+          <div class="card-tag">transparent</div>
+          <div class="code">border: 4px solid transparent;</div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- 5. OUTLINE -->
+    <section class="section">
+      <div class="section-title">5. outline (bordo esterno)</div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-label">Outline</div>
+          <div class="demo-box out-solid"></div>
+          <div class="card-tag">outline solid</div>
+          <div class="code">
+            outline: 3px solid yellow;<br />outline-offset: 4px;
+          </div>
+          <div class="card-desc">Non occupa spazio nel layout.</div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Outline</div>
+          <div class="demo-box out-dashed"></div>
+          <div class="card-tag">outline dashed</div>
+          <div class="code">
+            outline: 3px dashed pink;<br />outline-offset: 6px;
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Outline</div>
+          <div class="demo-box out-double"></div>
+          <div class="card-tag">outline double</div>
+          <div class="code">
+            outline: 4px double white;<br />outline-offset: 4px;
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Outline</div>
+          <div class="demo-box out-inset"></div>
+          <div class="card-tag">outline inset</div>
+          <div class="code">
+            outline: 3px inset green;<br />outline-offset: 2px;
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider" />
+
+    <!-- 6. BOX-SHADOW border -->
+    <section class="section">
+      <div class="section-title">6. box-shadow come bordo</div>
+      <div class="grid">
+        <div class="card">
+          <div class="card-label">Shadow border</div>
+          <div class="demo-box sh-single"></div>
+          <div class="card-tag">singolo</div>
+          <div class="code">box-shadow: 0 0 0 3px yellow;</div>
+          <div class="card-desc">
+            Simula un bordo senza modificare il layout.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Shadow border</div>
+          <div class="demo-box sh-double"></div>
+          <div class="card-tag">doppio</div>
+          <div class="code">
+            box-shadow: 0 0 0 3px yellow,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0
+            0 0 6px pink;
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Shadow border</div>
+          <div class="demo-box sh-triple"></div>
+          <div class="card-tag">triplo</div>
+          <div class="code">
+            box-shadow: 0 0 0 2px yellow,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0
+            0 0 4px pink,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0
+            0 0 6px green;
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Shadow border</div>
+          <div class="demo-box sh-glow"></div>
+          <div class="card-tag">glow</div>
+          <div class="code">
+            box-shadow: 0 0 0 2px yellow,<br />&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;0
+            0 20px yellow;
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Shadow border</div>
+          <div class="demo-box sh-inset"></div>
+          <div class="card-tag">inset interno</div>
+          <div class="code">box-shadow: inset 0 0 0 3px pink;</div>
+          <div class="card-desc">
+            Il bordo appare all'interno dell'elemento.
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-label">Pseudo-element</div>
+          <div
+            class="demo-box pseudo-box"
+            style="position: relative; height: 80px"
+          ></div>
+          <div class="card-tag">::before gradient</div>
+          <div class="code">
+            ::before { background: gradient; }<br />::after { background: bg;
+            inset: 2px; }
+          </div>
+          <div class="card-desc">Bordo gradiente con pseudo-elemento.</div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
